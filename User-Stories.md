@@ -4,8 +4,8 @@
 
 
 2) Card: As a Developer, I want a Battleship model that can easily modify itself so that it is easy to implement game actions.
-* Conversation:
-* Confirmation:   
+* Conversation: Modification will occur server side via Java code - after JSON has been converted to Java object, conditionals can be used to check what the move made was (the GET request in question) and modify values in the Java class (the server side Battleship model).
+* Confirmation: Easiest way to test would be via server side printouts (in Spark?) 
 
 
 3) Card: As a User, I want to be able to add a ship so that I can start a game.
@@ -13,7 +13,7 @@
 * Confirmation:
 
 
-4) Card: As a User, I want to have a computerized opponent to play against so that I can play the game.
+4) Card: As a User, I want to have a computerized opponent that can place ships and take turns so that I can play the game.
 * Conversation:
 * Confirmation:
 
