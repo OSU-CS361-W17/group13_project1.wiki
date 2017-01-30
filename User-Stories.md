@@ -19,8 +19,8 @@
 
 
 5) Card: As a User, I want to be able to fire a shot so that I can play the game.
-* Conversation: 
-* Confirmation:  
+* Conversation: Each turn, both the player and the computer will have one shot to fire. The player will choose the coordinates of this shot by either clicking on the game board or entering the desired coordinates in some input box. If the shot hits an opponent ship, it will be registered as a hit. 
+* Confirmation: The view should express exactly where the shot went, thereby confirming the code behind the shot. Additional print out messages from the back-end could give a more in-depth confirmation. 
 
 
 6) Card: As a User, I want to see the game board so that I can play the game easily.
