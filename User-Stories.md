@@ -30,3 +30,7 @@
 7) Card: As a User, I want the game to have winning and losing conditions so I won't be stuck eternally playing the game until some external factor triggers some failure in the code.
 * Conversation:
 * Confirmation:
+
+8) Card: As a programmer, I want the front and back-end to communicate via GET and POST HTTP methods so that the game state can be a server-side resource. **Note: This may count as part of User Story #1.**
+* Conversation:
+* Confirmation:
