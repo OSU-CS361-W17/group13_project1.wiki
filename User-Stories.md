@@ -9,8 +9,8 @@
 
 
 3) Card: As a User, I want to be able to add a ship so that I can start a game.
-* Conversation:
-* Confirmation:
+* Conversation: Just like in the board game, User should be able to position and rotate their specified number of battleships before the game commences. This will occur in the view on the client side (because it requires user input), either by selecting the position with the mouse, or entering the desired coordinates for each ship.
+* Confirmation: The view should display the ships that the user places, thereby confirming their locations and placements. Also could printout back-end values corresponding with the ships to ensure they initialized correctly.
 
 
 4) Card: As a User, I want to have a computerized opponent that can place ships and take turns so that I can play the game.
