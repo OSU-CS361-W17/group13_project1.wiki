@@ -14,8 +14,8 @@
 
 
 4) Card: As a User, I want to have a computerized opponent that can place ships and take turns so that I can play the game.
-* Conversation:
-* Confirmation:
+* Conversation: How random is the computer going to be? Does it place ships in the same spot every time? Does it randomly place ships? Does it randomly fire or work in an axis around a hit that it lands? How smart do we want our AI? From a technical standpoint - this will need to be able to be accessed based on automated POST requests, then the JSON/Java Object will be modified by the computer player methods.
+* Confirmation: There should be some sort of feedback on the front-end, depending on whether we implement the back-end correctly. 
 
 
 5) Card: As a User, I want to be able to fire a shot so that I can play the game.
