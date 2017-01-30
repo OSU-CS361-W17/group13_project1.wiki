@@ -3,9 +3,9 @@
 * Confirmation: 2 tests - printout/check Java class object values after conversion (and creation), then check the front-end and see if changes have been correctly applied to game board to prove that Java object has been transferred back into JSON.
 
 
-2) Card: As a Developer, I want a Battleship model that can easily modify itself so that it is easy to implement game actions.
-* Conversation: Modification will occur server side via Java code - after JSON has been converted to Java object, conditionals can be used to check what the move made was (the GET request in question) and modify values in the Java class (the server side Battleship model).
-* Confirmation: Easiest way to test would be via server side printouts (in Spark?) 
+2) Card: As a Developer, I want a Battleship model that can easily modify itself to implement game actions.
+* Conversation: Initial Java object must be created for usage throughout program. Modification will occur server side via Java code - after JSON has been converted to Java object, conditionals can be used to check what the move made was (the GET request in question) and modify values in the Java class (the server side Battleship model).
+* Confirmation: Easiest way to test would be via server side printouts (in Spark?)
 
 
 3) Card: As a User, I want to be able to add a ship so that I can start a game.
