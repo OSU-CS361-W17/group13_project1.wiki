@@ -24,9 +24,9 @@
 
 
 6) Card: As a User, I want to see the game board so that I can play the game easily.
-* Conversation:
-* Confirmation:
+* Conversation: This has already been implemented in the front-end. However, if someone wants to modify the front-end files (and doesn't make them incompatible with the JSON template and server code), that's perfectly acceptable.
+* Confirmation: Load the game and view the front-end HTML file.
 
 7) Card: As a User, I want the game to have winning and losing conditions so I won't be stuck eternally playing the game until some external factor triggers some failure in the code.
-* Conversation:
-* Confirmation:
+* Conversation: All ships will theoretically need a 'sink' state where they are removed from the game once all of their segments have been hit. Once all ships of either the computer or player have been sunk, a conditional needs to be implemented to end the game, submit a message, and close necessary files. Do we want to be able to restart the game or simply exit?
+* Confirmation: The game will be over when all ships on either side have been hit. If the game doesn't end, then this hasn't been correctly implemented.
