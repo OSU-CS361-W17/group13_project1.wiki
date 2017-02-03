@@ -28,5 +28,5 @@
 * Confirmation: Load the game and view the front-end HTML file.
 
 7) Card: As a User, I want the game to have winning and losing conditions so I won't be stuck eternally playing the game until some external factor triggers some failure in the code.
-* Conversation: All ships will theoretically need a 'sink' state where they are removed from the game once all of their segments have been hit. Once all ships of either the computer or player have been sunk, a conditional needs to be implemented to end the game, submit a message, and close necessary files. Do we want to be able to restart the game or simply exit?
-* Confirmation: The game will be over when all ships on either side have been hit. If the game doesn't end, then this hasn't been correctly implemented.
+* Conversation: Once all ships of either the computer or player have been sunk, a conditional needs to be implemented to end the game and close or wipe necessary files (ex game model). As per TA instructions, don't have to restart - just have to end.
+* Confirmation: Function will check if Battleshipmodel.playerHits[] or Battleshipmodel.computerHits[] == 16. If so, then game model will wipe.
